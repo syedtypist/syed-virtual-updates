@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "1.97",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.97/SyedVirtual.apk",
-  "notes": "vc134 final build on vc133: logo corrected (S brown #4E342E, V light blue #38A9FF, V deep blue #1F58F0), categories reorganized (every item opens from its own category button; Mazeed-sheet tail fixed), clone cards redesigned (bigger, country+city, device, login status/Gmail on card, KHOL extra button removed), plus Claude R2 adoption: installer capabilities (FileBridge, MODE_INHERIT_EXISTING, multi-package/Trichrome), per-Phone authenticator registry (L23), [SelfTest] per-check lines, lazy sibling-seed trigger + cache-off flags, two-stage setup, MIX skins (skinId fixed per Phone at creation).",
-  "notesUr": "1.97: logo durust (S brown, V neelay shades), categories reorganize (har cheez apne button se), clone cards naye (bade, poori details card par, extra button khatam), installer + accounts registry + MIX skins.",
-  "sha256": "45fbf2e1c9c1ae428b5abb74f68e0eb49181b2d8a9fa2da793ffa6dc144a8b19"
+  "versionCode": 135,
+  "versionName": "1.98",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.98/SyedVirtual.apk",
+  "notes": "vc135 combined build on vc134: F-GSF-2 fixed (pre-seed now fills BOTH ActivityThread caches via the framework's own getPackageInfo(includeCode=false) route, with poisoned-entry eviction, signature-resilient reflection and fallback, so GMS can create the GSF package context); F-ARM-1 guard completed at both call sites with atomic [BOOT-ARM] witnesses; [STUB-ATTR] attribution; H4-4 audited, no change needed.",
+  "notesUr": "1.98: GMS/GSF context wali deewar ka fix (dono caches), boot-arming ki takmeel, stub attribution.",
+  "sha256": "a0e7387d1dd884b22bc7de832f65039976daee896d71378ae24b9468b9e282a0"
 }
