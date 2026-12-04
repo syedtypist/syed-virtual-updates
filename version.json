@@ -1,8 +1,8 @@
 {
-  "versionCode": 135,
-  "versionName": "1.98",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.98/SyedVirtual.apk",
-  "notes": "vc135 combined build on vc134: F-GSF-2 fixed (pre-seed now fills BOTH ActivityThread caches via the framework's own getPackageInfo(includeCode=false) route, with poisoned-entry eviction, signature-resilient reflection and fallback, so GMS can create the GSF package context); F-ARM-1 guard completed at both call sites with atomic [BOOT-ARM] witnesses; [STUB-ATTR] attribution; H4-4 audited, no change needed.",
-  "notesUr": "1.98: GMS/GSF context wali deewar ka fix (dono caches), boot-arming ki takmeel, stub attribution.",
-  "sha256": "a0e7387d1dd884b22bc7de832f65039976daee896d71378ae24b9468b9e282a0"
+  "versionCode": 136,
+  "versionName": "1.99",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.99/SyedVirtual.apk",
+  "notes": "New design: clean welcome home screen. Tap the SVV logo to open the Dashboard strip, tap the menu for the menu strip. Slim side strips, sections open in the main screen with one smooth stylish animation. New About section with Check for updates. All features unchanged.",
+  "notesUr": "Naya design: saaf welcome screen. Logo dabane par Dashboard strip, three dots par menu strip. Patli side strips, har section main screen mai aik hi smooth stylish animation se khulta hai. Naya About section jahan se update check ho sakta hai. Saare features ayn waisa hi hain.",
+  "sha256": "0f9f9a21daf4d92482019678852d6e3dbaad96f758559d8e6a151ab43e9fde41"
 }
