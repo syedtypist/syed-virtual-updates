@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "1.101",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.101/SyedVirtual.apk",
-  "notes": "Google sign-in fixes: correct GMS version reporting and full intent-extras tracing; killswitch and package-manager identity fixes; split-APK install fix; ANR improvements; advanced BOOT-PULSE launch witness; new first-launch Permissions Wizard.",
-  "notesUr": "Google sign-in ki durustiyan: GMS version ab sahi milega aur intent extras ki poori tracing; killswitch aur package-manager identity fixes; split-APK install fix; ANR behtariyan; advanced BOOT-PULSE launch pehredar; pehli launch par naya Permissions Wizard.",
-  "sha256": "804d819220adf4fdb91927a0c859c7729d4b62e068c4038f651e334527b01ae0"
+  "versionCode": 139,
+  "versionName": "1.102",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.102/SyedVirtual.apk",
+  "notes": "Sign-in inside Phone now takes the real Google authenticator path; fixed a Play services crash; rebuilt the boot witness so launch stalls on other phone brands can be pinpointed.",
+  "notesUr": "Phone ke andar sign-in ab asal Google raste se hoga; Play services ka crash fix; boot pehredar dobara banaya gaya taake doosre phones par rukawat ki wajah pakri ja sake.",
+  "sha256": "e91ad469accf0fde1b1b7847f3ef541444c66241ff01ec34c9c13910a80af189"
 }
