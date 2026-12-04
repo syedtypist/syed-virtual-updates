@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "1.96",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.96/SyedVirtual.apk",
-  "notes": "vc133 combined build: F-ARM-1 boot arming, user seats Tier 1+2a (getProfileParentId USER_NULL, FLAG_MAIN), F-GSF-1 GSF package-context pre-seed (both caches, strong ref, sanitization + tripwire), Defect C navbar fixes (synthesis delete, 3-way wrap rule, NAV relay signals), [WORLD-OK] self-test + seat-trace + loop-breaker, full UI audit (68 sections) + UiTokens polish, logo SVV in brown shades (S #4E342E, V1 #6D4C41, V2 #3E2723).",
-  "notesUr": "1.96 combined build: boot arming, user seats, GSF context fix, navbar Defect C fix, self-test, poori UI audit aur logo ab brown shades mai.",
-  "sha256": "833c5b1a69191666d55193f34fa62cd68a2560aebeb69b0d5c80ff77d8c94a28"
+  "versionCode": 134,
+  "versionName": "1.97",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.97/SyedVirtual.apk",
+  "notes": "vc134 final build on vc133: logo corrected (S brown #4E342E, V light blue #38A9FF, V deep blue #1F58F0), categories reorganized (every item opens from its own category button; Mazeed-sheet tail fixed), clone cards redesigned (bigger, country+city, device, login status/Gmail on card, KHOL extra button removed), plus Claude R2 adoption: installer capabilities (FileBridge, MODE_INHERIT_EXISTING, multi-package/Trichrome), per-Phone authenticator registry (L23), [SelfTest] per-check lines, lazy sibling-seed trigger + cache-off flags, two-stage setup, MIX skins (skinId fixed per Phone at creation).",
+  "notesUr": "1.97: logo durust (S brown, V neelay shades), categories reorganize (har cheez apne button se), clone cards naye (bade, poori details card par, extra button khatam), installer + accounts registry + MIX skins.",
+  "sha256": "45fbf2e1c9c1ae428b5abb74f68e0eb49181b2d8a9fa2da793ffa6dc144a8b19"
 }
