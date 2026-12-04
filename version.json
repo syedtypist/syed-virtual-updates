@@ -1,8 +1,8 @@
 {
-  "versionCode": 136,
-  "versionName": "1.99",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.99/SyedVirtual.apk",
-  "notes": "New design: clean welcome home screen. Tap the SVV logo to open the Dashboard strip, tap the menu for the menu strip. Slim side strips, sections open in the main screen with one smooth stylish animation. New About section with Check for updates. All features unchanged.",
-  "notesUr": "Naya design: saaf welcome screen. Logo dabane par Dashboard strip, three dots par menu strip. Patli side strips, har section main screen mai aik hi smooth stylish animation se khulta hai. Naya About section jahan se update check ho sakta hai. Saare features ayn waisa hi hain.",
-  "sha256": "0f9f9a21daf4d92482019678852d6e3dbaad96f758559d8e6a151ab43e9fde41"
+  "versionCode": 137,
+  "versionName": "1.100",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.100/SyedVirtual.apk",
+  "notes": "Sections reorganized: search and sort on top, one-row buttons, cleaner layout. Google sign-in fix inside Phones, GMS stability improvements.",
+  "notesUr": "Sections ki nayi tartib: upar search aur sort, aik line mai buttons. Phones ke andar Google sign-in ka fix, GMS ki stability behtariyan.",
+  "sha256": "0cf91b216c2f60601aa242dcd64bb668608ca26defeb85b247b6ff7dbb115862"
 }
