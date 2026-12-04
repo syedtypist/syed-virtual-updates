@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "1.100",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.100/SyedVirtual.apk",
-  "notes": "Sections reorganized: search and sort on top, one-row buttons, cleaner layout. Google sign-in fix inside Phones, GMS stability improvements.",
-  "notesUr": "Sections ki nayi tartib: upar search aur sort, aik line mai buttons. Phones ke andar Google sign-in ka fix, GMS ki stability behtariyan.",
-  "sha256": "0cf91b216c2f60601aa242dcd64bb668608ca26defeb85b247b6ff7dbb115862"
+  "versionCode": 138,
+  "versionName": "1.101",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.101/SyedVirtual.apk",
+  "notes": "Google sign-in fixes: correct GMS version reporting and full intent-extras tracing; killswitch and package-manager identity fixes; split-APK install fix; ANR improvements; advanced BOOT-PULSE launch witness; new first-launch Permissions Wizard.",
+  "notesUr": "Google sign-in ki durustiyan: GMS version ab sahi milega aur intent extras ki poori tracing; killswitch aur package-manager identity fixes; split-APK install fix; ANR behtariyan; advanced BOOT-PULSE launch pehredar; pehli launch par naya Permissions Wizard.",
+  "sha256": "804d819220adf4fdb91927a0c859c7729d4b62e068c4038f651e334527b01ae0"
 }
