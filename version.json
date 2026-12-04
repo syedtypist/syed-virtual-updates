@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "1.102",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.102/SyedVirtual.apk",
-  "notes": "Sign-in inside Phone now takes the real Google authenticator path; fixed a Play services crash; rebuilt the boot witness so launch stalls on other phone brands can be pinpointed.",
-  "notesUr": "Phone ke andar sign-in ab asal Google raste se hoga; Play services ka crash fix; boot pehredar dobara banaya gaya taake doosre phones par rukawat ki wajah pakri ja sake.",
-  "sha256": "e91ad469accf0fde1b1b7847f3ef541444c66241ff01ec34c9c13910a80af189"
+  "versionCode": 140,
+  "versionName": "1.103",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.103/SyedVirtual.apk",
+  "notes": "Sign-in service connection fixed with full tracing; stats seat now installs before anything else so the Play services crash cannot return; account seat also installs early; boot witness now covers service and receiver processes too.",
+  "notesUr": "Sign-in ki service connection theek ki gayi hai mukammal tracing ke sath; stats seat ab sab se pehle lagti hai taake Play services wala crash wapis na aye; account seat bhi pehle lagti hai; boot pehredar ab service aur receiver processes ko bhi dekhta hai.",
+  "sha256": "8da0b1fc8138c41c0f946b39002c889a50b9e2f430204a8cd07d57127489db8d"
 }
