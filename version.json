@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "1.106",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.106/SyedVirtual.apk",
-  "notes": "Play Store no longer freezes when opening inside a Phone (provider seat waits fixed); web links from inside a Phone stay inside instead of opening the real Chrome; clone cards now show the app's real login state and honest Google wording; sign-in and Play diagnostics added for the next fix round.",
-  "notesUr": "Phone ke andar Play Store ab atakti nahi (seat intezar durust); Phone ke andar ke web links ab asal Chrome mai nahi khulte — andar hi rehte hain; clone cards par ab app ki asal login halat aur imaandaar Google matn dikhta hai; sign-in ki mukammal tashkhees agli durusti ke liye shamil hai.",
-  "sha256": "25cd430629045102380eb98d3250872866719b573ae1a2e9005418c6b2d2d8f9"
+  "versionCode": 144,
+  "versionName": "1.107",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.107/SyedVirtual.apk",
+  "notes": "Sign-in fix, GSF android_id fix, navbar cold-boot fix, registry data-loss fixes, OnePlus exit-loop witness + circuit breaker.",
+  "notesUr": "Sign-in fix, GSF pehchan fix, navbar fix, data-loss fixes, OnePlus band honay ki gawahi aur loop rok.",
+  "sha256": "16bd2575eae07d8db1bbe7371b993fa2f35a085a98db4068114656baf45e8175"
 }
