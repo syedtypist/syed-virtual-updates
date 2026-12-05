@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "1.104",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.104/SyedVirtual.apk",
-  "notes": "Sign-in fix, stats crash fix, Phone-only LDCloud-style buttons, license trial enforcement, ICCID parity.",
-  "notesUr": "Sign-in theek, stats crash theek, buttons sirf Phones mai LDCloud style, license trial 24 ghante ke baad lazmi, ICCID parity.",
-  "sha256": "6cec4aa84c7188f26c11fc4c9233c5561cd2e002f0658fab441087044ed465e4"
+  "versionCode": 142,
+  "versionName": "1.105",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.105/SyedVirtual.apk",
+  "notes": "Refresh fix: stored-copy refresh now records the exact failing path and falls back to a verified raw system read; Phone navbar sits above the system bar so its buttons work; sign-in diagnostics capture the full failure trace.",
+  "notesUr": "Refresh durust: nakami par asal path record hota hai aur tasdeeq-shuda fallback chalta hai; Phone ki navigation bar ab system bar se upar hai — teeno buttons kaam karenge; sign-in ki mukammal report ab mehfooz hoti hai.",
+  "sha256": "5f8557cfef71f4bcebbacfa3641663e55b039eacf372fcfb543ac9fe81eb7c07"
 }
