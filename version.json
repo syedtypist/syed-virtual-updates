@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "1.107",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.107/SyedVirtual.apk",
-  "notes": "Sign-in fix, GSF android_id fix, navbar cold-boot fix, registry data-loss fixes, OnePlus exit-loop witness + circuit breaker.",
-  "notesUr": "Sign-in fix, GSF pehchan fix, navbar fix, data-loss fixes, OnePlus band honay ki gawahi aur loop rok.",
-  "sha256": "16bd2575eae07d8db1bbe7371b993fa2f35a085a98db4068114656baf45e8175"
+  "versionCode": 145,
+  "versionName": "1.108",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.108/SyedVirtual.apk",
+  "notes": "Play Store crash fixed, TikTok launch freeze fixed, 49 audit fixes, timezone fixes.",
+  "notesUr": "Play Store crash theek, TikTok launch freeze theek, 49 audit fixes, time zone fixes.",
+  "sha256": "00991e77003f7871bd1dfe87b11be609fad31b2f02fa35c00d2c0d67e82cb2a1"
 }
