@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "1.108",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.108/SyedVirtual.apk",
-  "notes": "Play Store crash fixed, TikTok launch freeze fixed, 49 audit fixes, timezone fixes.",
-  "notesUr": "Play Store crash theek, TikTok launch freeze theek, 49 audit fixes, time zone fixes.",
-  "sha256": "00991e77003f7871bd1dfe87b11be609fad31b2f02fa35c00d2c0d67e82cb2a1"
+  "versionCode": 146,
+  "versionName": "1.109",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.109/SyedVirtual.apk",
+  "notes": "Play Store startup fix, GSF android_id topology fix, Google button in clones restored.",
+  "notesUr": "Play Store startup theek, GSF android_id ka masla hal, clones mai Google button wapas.",
+  "sha256": "6a1d1bbf425f58b6c8d6924c2186c069870f5aa95f2f7fed583fefc7535978fd"
 }
