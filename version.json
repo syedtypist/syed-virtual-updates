@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "1.116",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.116/SyedVirtual.apk",
-  "notes": "TikTok fresh-clone fix strengthened: front-posted looper guard + printer probe backstop. Three fresh clones passed on device. Recents-cards work continues.",
-  "notesUr": "TikTok fresh-clone fix aur mazboot: front-posted looper guard aur printer probe backstop. Device par teen fresh clones pass. Recents cards par kaam jari hai.",
-  "sha256": "0b502c69790fec923fab71af576d55b166473dbc1b351571ca35068bcf174d64"
+  "versionCode": 157,
+  "versionName": "1.117",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.117/SyedVirtual.apk",
+  "notes": "Google services now visible inside clones like a real phone; TikTok sign-in options complete; stability fixes.",
+  "notesUr": "Clones ke andar Google services ab asal phone ki tarah nazar aati hain; TikTok sign-in options mukammal hain; stability fixes shamil hain.",
+  "sha256": "86a032aadb3d3f95a419b8e6ce38ae5b7f7e584321891dcf75a9081f82c0501a"
 }
