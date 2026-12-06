@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "1.112",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.112/SyedVirtual.apk",
-  "notes": "TikTok fresh-clone startup fix: the first-launch logger loop is now contained.\nPlay Store launch-gate and Google services identity fixes included.",
-  "notesUr": "TikTok naye clone ki fix: pehli launch wala logger loop ab band hai.\nPlay Store aur Google services ki fixes bhi shamil hain.",
-  "sha256": "da758ad42e4ffd7427a7cdd3c4fd991523fe005f085e4fbb52ad78bc9d2aa2f1"
+  "versionCode": 152,
+  "versionName": "1.115",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.115/SyedVirtual.apk",
+  "notes": "Fresh-clone TikTok launch fix under test: burst witness + guarded looper-printer cycle fix.",
+  "notesUr": "Fresh-clone TikTok launch fix test mein hai: burst witness aur guarded looper-printer cycle fix.",
+  "sha256": "b08c36776799d9696f1e23ebf90032f36aca41eee6a360a7e1d28465becda8fd"
 }
