@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "1.115",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.115/SyedVirtual.apk",
-  "notes": "Fresh-clone TikTok launch fix under test: burst witness + guarded looper-printer cycle fix.",
-  "notesUr": "Fresh-clone TikTok launch fix test mein hai: burst witness aur guarded looper-printer cycle fix.",
-  "sha256": "b08c36776799d9696f1e23ebf90032f36aca41eee6a360a7e1d28465becda8fd"
+  "versionCode": 153,
+  "versionName": "1.116",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.116/SyedVirtual.apk",
+  "notes": "TikTok fresh-clone fix strengthened: front-posted looper guard + printer probe backstop. Three fresh clones passed on device. Recents-cards work continues.",
+  "notesUr": "TikTok fresh-clone fix aur mazboot: front-posted looper guard aur printer probe backstop. Device par teen fresh clones pass. Recents cards par kaam jari hai.",
+  "sha256": "0b502c69790fec923fab71af576d55b166473dbc1b351571ca35068bcf174d64"
 }
