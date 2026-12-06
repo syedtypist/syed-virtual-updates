@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "1.111",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.111/SyedVirtual.apk",
-  "notes": "TikTok first-launch fix: repeated manifest parsing now cached.\nBrand-new clones open smoothly without the startup hang.",
-  "notesUr": "TikTok pehli launch ki fix: manifest parse ab cache hota hai.\nNaye clones ab atakay baghair smooth khulte hain.",
-  "sha256": "d87b622afde80ee2d48f4433316f456e560569162c5afc5a2692f4df28676b61"
+  "versionCode": 149,
+  "versionName": "1.112",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.112/SyedVirtual.apk",
+  "notes": "TikTok fresh-clone startup fix: the first-launch logger loop is now contained.\nPlay Store launch-gate and Google services identity fixes included.",
+  "notesUr": "TikTok naye clone ki fix: pehli launch wala logger loop ab band hai.\nPlay Store aur Google services ki fixes bhi shamil hain.",
+  "sha256": "da758ad42e4ffd7427a7cdd3c4fd991523fe005f085e4fbb52ad78bc9d2aa2f1"
 }
