@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "1.110",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.110/SyedVirtual.apk",
-  "notes": "TikTok clone first-launch crash fix.\nPlay Store opening fix inside Phone.\nGoogle sign-in groundwork (GSF identity).\nPhone screens now use the per-Phone real-phone look (two skins by model); No Google account badge removed from clone cards.",
-  "notesUr": "TikTok clone ki pehli launch crash fix.\nPhone ke andar Play Store khulne ki fix.\nGoogle sign-in ki tayyari (GSF identity).\nPhone screens ab har Phone ki asal look use karti hain (model ke hisab se do skins); clone cards se No Google account badge hata diya gaya.",
-  "sha256": "4fc68586545e644ec18ffd5f6354f1861a834fb34de239e32ca0af8e63d2202a"
+  "versionCode": 148,
+  "versionName": "1.111",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.111/SyedVirtual.apk",
+  "notes": "TikTok first-launch fix: repeated manifest parsing now cached.\nBrand-new clones open smoothly without the startup hang.",
+  "notesUr": "TikTok pehli launch ki fix: manifest parse ab cache hota hai.\nNaye clones ab atakay baghair smooth khulte hain.",
+  "sha256": "d87b622afde80ee2d48f4433316f456e560569162c5afc5a2692f4df28676b61"
 }
