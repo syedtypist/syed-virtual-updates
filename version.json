@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "1.145",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.145/SyedVirtual_v1.145.apk",
-  "notes": "Google sign-in response fixed, lighter launch, black launch screen, clone preparation at creation.",
-  "notesUr": "Google sign-in jawab theek, launch halka, kaali launch screen, clone tayari creation par.",
-  "sha256": "0d23f89f4d56770c2db492896cb1e5e73421619f7be749d6c0e9f4856fe4ecd2"
+  "versionCode": 186,
+  "versionName": "1.146",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.146/SyedVirtual_v1.146.apk",
+  "notes": "Syed Virtual 1.146 — bari update: launch tayari, Google sign-in, leaks band, TikTok smooth. Phone parakh: TikTok khulta hai, crash nahi.",
+  "notesUr": "Syed Virtual 1.146 — bari update: launch tayari, Google sign-in, leaks band, TikTok smooth. Phone parakh: TikTok khulta hai, crash nahi.",
+  "sha256": "1cbcdc493738831b4c45d36d55015bb4a019e426fa7c8710f16154d7cde98bdb"
 }
