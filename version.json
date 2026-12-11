@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "1.117",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.117/SyedVirtual.apk",
-  "notes": "Google services now visible inside clones like a real phone; TikTok sign-in options complete; stability fixes.",
-  "notesUr": "Clones ke andar Google services ab asal phone ki tarah nazar aati hain; TikTok sign-in options mukammal hain; stability fixes shamil hain.",
-  "sha256": "86a032aadb3d3f95a419b8e6ce38ae5b7f7e584321891dcf75a9081f82c0501a"
+  "versionCode": 185,
+  "versionName": "1.145",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.145/SyedVirtual_v1.145.apk",
+  "notes": "Google sign-in response fixed, lighter launch, black launch screen, clone preparation at creation.",
+  "notesUr": "Google sign-in jawab theek, launch halka, kaali launch screen, clone tayari creation par.",
+  "sha256": "0d23f89f4d56770c2db492896cb1e5e73421619f7be749d6c0e9f4856fe4ecd2"
 }
