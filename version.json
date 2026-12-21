@@ -1,8 +1,8 @@
 {
-  "versionCode": 197,
-  "versionName": "1.157",
-  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.157/SyedVirtual_v1.157.apk",
-  "notes": "Syed Virtual 1.157 — new update with improvements and bug fixes.",
-  "notesUr": "Syed Virtual 1.157 — nayi update, behtari aur bug fixes ke sath.",
-  "sha256": "c57351af86d5e53fe5fd59b2be2af8feedc6401c15a2987559aa73f1ffa0b422"
+  "versionCode": 199,
+  "versionName": "1.159",
+  "apk": "https://github.com/syedtypist/syed-virtual-updates/releases/download/v1.159/SyedVirtual_v1.159.apk",
+  "notes": "Syed Virtual 1.159 — new update with improvements and bug fixes.",
+  "notesUr": "Syed Virtual 1.159 — nayi update, behtari aur bug fixes ke sath.",
+  "sha256": "a3392bc62a28e7f7cdde4de24a783070dd60b07dac534010d220ff2030f09998"
 }
